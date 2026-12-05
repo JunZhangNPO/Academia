@@ -1,7 +1,5 @@
-- Tina Nabatchi
-- https://www.youtube.com/watch?v=r8DxQfgGbpE
 
-- Case
+- https://www.youtube.com/watch?v=r8DxQfgGbpE (Strategies for Recruitment and Participation) 
 - OpenStreetMap
   
 
